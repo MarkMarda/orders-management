@@ -32,3 +32,9 @@ build/
 ### VS Code ###
 .vscode/
 .DS_Store
+
+### evn
+.env
+
+#### volumes ##
+db_orders_management
