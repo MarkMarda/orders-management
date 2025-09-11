@@ -33,4 +33,12 @@ public class ClientEntity {
 
     @Column(name = "FECHA_CREACION")
     private LocalDateTime fechaCreacion;
+
+    public LocalDateTime getFechaCreacion() {
+        return fechaCreacion;
+    }
+
+    public void setFechaCreacion(LocalDateTime fechaCreacion) {
+        this.fechaCreacion = fechaCreacion;
+    }
 }
